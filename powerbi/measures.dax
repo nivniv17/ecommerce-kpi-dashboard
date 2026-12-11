@@ -1,0 +1,11 @@
+// DAX measures used in the dashboard.
+// Create each one separately: Home -> New measure -> paste ONE line.
+// Table name in the .pbix is e_commerce_clean_dataset.
+
+Total Products        = COUNTROWS(e_commerce_clean_dataset)
+Total Brands          = DISTINCTCOUNT(e_commerce_clean_dataset[brand])
+Avg MRP               = AVERAGE(e_commerce_clean_dataset[mrp])
+Avg Selling Price     = AVERAGE(e_commerce_clean_dataset[sell_price])
+Avg Discount %        = AVERAGE(e_commerce_clean_dataset[discount_pct]) / 100
+Avg Sizes per Product = AVERAGE(e_commerce_clean_dataset[size_count])
+Total Discount Value  = SUM(e_commerce_clean_dataset[discount_amount])
