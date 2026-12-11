@@ -2,8 +2,6 @@
 
 Turning raw fashion e-commerce listings into a SQL-backed, interactive **Power BI** dashboard for centralized KPI monitoring and business analysis.
 
-> Self project, built for learning SQL and Power BI end to end.
-
 !<img width="662" height="373" alt="image" src="https://github.com/user-attachments/assets/2754d519-ba9c-49f4-a612-1c441dec7c22" />
 
 
