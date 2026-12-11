@@ -58,7 +58,7 @@ ecommerce-kpi-dashboard/
 4. Run `sql/03_kpi_queries.sql` one query at a time.
 5. Open `powerbi/e_commerce_dashboard.pbix` in Power BI Desktop (or load `data/e_commerce_clean_dataset.csv` and add the measures from `powerbi/measures.dax`).
 
-The full walkthrough, with explanations for beginners, is in [docs/STEP_BY_STEP.md](docs/STEP_BY_STEP.md).
+The full walkthrough, with explanations is in (for self) [docs/STEP_BY_STEP.md](docs/STEP_BY_STEP.md).
 
 ## Limitations
 - The dataset is a **catalog snapshot**: it has no sales, orders, dates or delivery times, so the analysis covers listings, prices and discounts, not revenue or lead time.
